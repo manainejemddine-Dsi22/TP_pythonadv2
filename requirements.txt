@@ -1,0 +1,14 @@
+fastapi
+sqlalchemy
+psycopg2-binary
+uvicorn
+pydantic
+langchain
+langchain-groq
+langchain-community
+pydantic
+duckduckgo-search
+requests
+beautifulsoup4
+matplotlib
+
